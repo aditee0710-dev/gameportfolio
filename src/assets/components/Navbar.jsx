@@ -6,6 +6,8 @@ function Navbar({ progress, coins, theme, muted, onThemeToggle, onMusicToggle })
         <span>Adventure Portfolio</span>
       </a>
 
+
+      
       <div className="nav-stats">
         <div className="progress-shell" title="Exploration progress">
           <span style={{ width: `${progress}%` }} />
@@ -14,6 +16,8 @@ function Navbar({ progress, coins, theme, muted, onThemeToggle, onMusicToggle })
         <span className="coin-pill">Stars {coins}/7</span>
       </div>
 
+
+      
       <div className="nav-actions">
         <button onClick={onMusicToggle}>{muted ? 'Music Off' : 'Music On'}</button>
         <button onClick={onThemeToggle}>{theme === 'dark' ? 'Light' : 'Dark'}</button>
