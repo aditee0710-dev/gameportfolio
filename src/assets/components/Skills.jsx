@@ -1,8 +1,5 @@
 const skills = ['HTML', 'CSS', 'JavaScript', 'React', 'C++', 'Git', 'Problem Solving'];
 
-
-
-
 function Skills() {
   return (
     <div className="section-content">
