@@ -15,6 +15,8 @@ function Hero({ onStart }) {
         </button>
       </div>
 
+
+      
       <div className="spawn-stage" aria-label="Animated character preview">
         <Player position={{ x: 0, y: 0 }} preview />
         <div className="spawn-ring" />
