@@ -22,6 +22,8 @@ function Player({ position = { x: 0, y: 0 }, preview = false }) {
         transform: `translate(${position.x}px, ${position.y}px)`
       };
 
+
+  
   return (
     <div className={`player ${preview ? "preview-player" : ""}`} style={style}>
       <div className="player-head"></div>
