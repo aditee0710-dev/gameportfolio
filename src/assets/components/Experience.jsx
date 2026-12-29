@@ -5,6 +5,8 @@ const experience = [
     time: '2024 - Present',
     detail: 'Replace this with a short summary of what you built, learned, or shipped.'
   },
+
+  
   {
     role: 'Freelance / Personal Projects',
     place: 'Self-directed',
@@ -12,6 +14,8 @@ const experience = [
     detail: 'Replace this with notable projects, hackathons, or open-source contributions.'
   }
 ];
+
+
 
 function Experience() {
   return (
