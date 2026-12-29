@@ -8,6 +8,8 @@ function About()
         I am a curious developer who enjoys building clean, interactive web experiences and solving
         practical problems with code.
       </p>
+
+      
       <div className="info-grid">
         <article>
           <h3>Education</h3>
