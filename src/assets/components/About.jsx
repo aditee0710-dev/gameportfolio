@@ -1,4 +1,5 @@
-function About() {
+function About() 
+{
   return (
     <div className="section-content">
       <p className="eyebrow">About Me Forest</p>
@@ -24,5 +25,4 @@ function About() {
     </div>
   );
 }
-
 export default About;
