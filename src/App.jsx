@@ -18,6 +18,8 @@ const sectionComponents = {
   contact: Contact
 };
 
+
+
 function App() {
   const [loading, setLoading] = useState(true);
   const [started, setStarted] = useState(false);
@@ -67,7 +69,6 @@ function App() {
       </div>
     );
   }
-
   return (
     <div className={`app ${theme}`}>
       <div className="custom-cursor" />
