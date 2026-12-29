@@ -1,9 +1,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Player from './Player.jsx';
-
 const WORLD = { width: 1250, height: 760 };
 const PLAYER = { width: 38, height: 54 };
-
 const areas = [
   { id: 'about', name: 'About Me Forest', x: 170, y: 150, w: 210, h: 150, icon: 'Forest' },
   { id: 'skills', name: 'Skills Dungeon', x: 770, y: 115, w: 210, h: 160, icon: 'Dungeon' },
@@ -11,7 +9,6 @@ const areas = [
   { id: 'experience', name: 'Experience Mountain', x: 140, y: 525, w: 250, h: 150, icon: 'Mountain' },
   { id: 'contact', name: 'Contact Portal', x: 890, y: 500, w: 220, h: 155, icon: 'Portal' }
 ];
-
 const obstacles = [
   { x: 575, y: 170, w: 95, h: 88 },
   { x: 410, y: 610, w: 110, h: 80 },
