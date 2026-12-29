@@ -16,6 +16,8 @@ const projects = [
   }
 ];
 
+
+
 function Projects() {
   return (
     <div className="section-content">
